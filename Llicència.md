@@ -1,0 +1,1 @@
+Projecte sota llicència : **CC BY-NC-SA 4.0**
