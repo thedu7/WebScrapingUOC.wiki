@@ -1,1 +1,1 @@
-La pràctica ha estat realitzada individualment per l'Eduard Ruiz Solé.
+La pràctica ha estat realitzada individualment per l'**Eduard Ruiz Solé**.
